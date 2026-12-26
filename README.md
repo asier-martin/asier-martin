@@ -43,9 +43,11 @@ I build **AI solutions and automations** — from data pipelines and ML models t
 
 | Project | Description | Stack |
 |---|---|---|
-| [**invoice-extractor**](https://github.com/K4iserDev/invoice-extractor) | Extracts number, date, issuer and total from Spanish & international PDF invoices and exports them to Excel | Python · pdfplumber · regex · openpyxl |
-| [**Invoice-Chatbot**](https://github.com/K4iserDev/Invoice-Chatbot) | Chat assistant that answers natural-language questions about the extracted invoice data | Python · OpenAI API |
-| [**Quant**](https://github.com/K4iserDev/Quant) | Quantitative research on gold M5: hypotheses tested against random controls, placebos and out-of-sample data | Python · pandas · LightGBM · statsmodels |
+| [**trading-bots-portfolio**](https://github.com/asier-martin/trading-bots-portfolio) | Trading bots from idea to live portfolio: random-entry controls, permutation tests, Monte Carlo and live results vs backtest | Python · pandas · MT5 |
+| [**trading-dashboard**](https://asier-martin.github.io/trading-dashboard-demo/) | Live demo of a dashboard that compares trading bots with their backtest, using made-up data | Python · JavaScript |
+| [**invoice-extractor**](https://github.com/asier-martin/invoice-extractor) | Extracts number, date, issuer and total from Spanish & international PDF invoices and exports them to Excel | Python · pdfplumber · regex · openpyxl |
+| [**Invoice-Chatbot**](https://github.com/asier-martin/Invoice-Chatbot) | Chat assistant that answers natural-language questions about the extracted invoice data | Python · OpenAI API |
+| [**Quant**](https://github.com/asier-martin/Quant) | Quantitative research on gold M5: hypotheses tested against random controls, placebos and out-of-sample data | Python · pandas · LightGBM · statsmodels |
 
 ### 💡 What I can help with
 
